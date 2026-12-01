@@ -1,3 +1,6 @@
+
+<img width="1875" height="220" alt="image" src="https://github.com/user-attachments/assets/057ff883-86b5-4683-8d82-2f8a631a4404" />
+
 # Tiny Local HTTP Service
 
 A small Python HTTP service packaged for a laptop. It uses only the Python standard library and Docker Compose; there is no cloud account or payment setup.
